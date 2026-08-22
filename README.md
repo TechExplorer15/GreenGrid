@@ -1,4 +1,4 @@
-# GreenGrid
+# GreenGrid: A EV and CNG Charging Station Management System.
 
 GreenGrid is a real-time EV and CNG charging station management platform that connects users to a network of charging stations.
 

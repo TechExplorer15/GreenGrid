@@ -38,7 +38,7 @@ GreenGrid is a real-time EV and CNG charging station management platform that co
 ### Prerequisites
 - Node.js (v14 or later)
 - MongoDB
-- Git
+- Git and Github
 
 ### Installation
 
